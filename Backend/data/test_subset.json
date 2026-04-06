@@ -1,0 +1,71 @@
+[
+    {
+        "async_status": null,
+        "atlas_mode_enabled": null,
+        "context_scopes": null,
+        "conversation_id": "712735cc-5bbe-4bd1-a90d-eb74267812cb",
+        "conversation_origin": null,
+        "conversation_template_id": null,
+        "create_time": 1711521901.432477,
+        "current_node": "710a6544-3eae-42dd-ba71-140d4eae9b08",
+        "default_model_slug": "text-davinci-002-render-sha",
+        "disabled_tool_ids": [],
+        "gizmo_type": null,
+        "id": "712735cc-5bbe-4bd1-a90d-eb74267812cb",
+        "is_archived": false,
+        "is_do_not_remember": null,
+        "is_starred": null,
+        "mapping": {
+            "65aabc7a-97d4-4902-970e-6e9c29eab37a": {
+                "children": [
+                    "aaa2b168-0439-4349-aac7-b693667558c0"
+                ],
+                "id": "65aabc7a-97d4-4902-970e-6e9c29eab37a",
+                "message": {
+                    "author": {
+                        "role": "system"
+                    },
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            ""
+                        ]
+                    },
+                    "status": "finished_successfully"
+                }
+            },
+            "aaa2b168-0439-4349-aac7-b693667558c0": {
+                "children": [],
+                "id": "aaa2b168-0439-4349-aac7-b693667558c0",
+                "message": {
+                    "author": {
+                        "role": "user"
+                    },
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hello world!"
+                        ]
+                    },
+                    "status": "finished_successfully"
+                }
+            },
+            "8c99ddf6-31a9-4e23-97ae-ea5470874dc6": {
+                "children": [],
+                "id": "8c99ddf6-31a9-4e23-97ae-ea5470874dc6",
+                "message": {
+                    "author": {
+                        "role": "assistant"
+                    },
+                    "content": {
+                        "content_type": "text",
+                        "parts": [
+                            "Hi there!"
+                        ]
+                    },
+                    "status": "finished_successfully"
+                }
+            }
+        }
+    }
+]

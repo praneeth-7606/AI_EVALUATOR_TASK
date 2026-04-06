@@ -1,0 +1,46 @@
+{
+    "session_id": "sample-001",
+    "source": "antigravity",
+    "messages": [
+        {
+            "role": "user",
+            "content": "I need to implement a new login endpoint using FastAPI. Can we plan the structure?"
+        },
+        {
+            "role": "assistant",
+            "content": "Sure! For a login endpoint, we need a Pydantic model for input, a JWT utility for tokens, and the route itself. Let's start with the model."
+        },
+        {
+            "role": "user",
+            "content": "Sounds good. Build the UserLogin model with email and password fields."
+        },
+        {
+            "role": "assistant",
+            "content": "Here is the model:\n\n```python\nfrom pydantic import BaseModel, EmailStr\n\nclass UserLogin(BaseModel):\n    email: EmailStr\n    password: str\n```"
+        },
+        {
+            "role": "user",
+            "content": "Now implement the route. It should check dummy credentials for now."
+        },
+        {
+            "role": "assistant",
+            "content": "Implemented the route in `app/routes/auth.py`. It returns a token if credentials match `admin@example.com`."
+        },
+        {
+            "role": "user",
+            "content": "Wait, I am getting an error: 'FastAPI' object has no attribute 'model'. Can you fix?"
+        },
+        {
+            "role": "assistant",
+            "content": "Ah, my apologies. I used the wrong syntax for the router. Here is the fix."
+        },
+        {
+            "role": "user",
+            "content": "Works now! Let's verify with a test script."
+        },
+        {
+            "role": "assistant",
+            "content": "Great! Here is a simple `pytest` snippet to verify the login flow."
+        }
+    ]
+}
